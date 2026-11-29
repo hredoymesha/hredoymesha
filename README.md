@@ -12,12 +12,12 @@
 
 ## About
 
-I'm a Data & IT Analyst based in Helsinki - Finland, with an MSc in Governance of Digitalisation from Åbo Akademi University. I turn raw data into clear KPI reporting and use it to improve digital services.
+I'm a Data & IT Analyst based in Helsinki, Finland, with an MSc in Governance of Digitalisation from Åbo Akademi University. I work with KPI reporting, Excel and Python analysis, and improving digital services.
 
 <table width="100%">
   <tr>
     <td width="170" valign="top"><b>Focus</b></td>
-    <td>KPI dashboards, Excel/Python analysis, digital service improvement, web development, and data-driven project delivery</td>
+    <td>KPI dashboards, Excel/Python analysis, digital service improvement, web development, and project work</td>
   </tr>
   <tr>
     <td width="170" valign="top"><b>Background</b></td>
@@ -38,24 +38,24 @@ I'm a Data & IT Analyst based in Helsinki - Finland, with an MSc in Governance o
 <a href="https://github.com/hredoymesha?tab=repositories"><img src="ticker.svg" alt="Projects: DevForge, Personal Assistant, Fundraising KPI Analysis, Excel Retail Operations Dashboard, Airbnb Market Insights Analysis, VRGP Remote Guidance Case Study" width="100%" /></a>
 
 <p align="center">
-  <a href="https://github.com/hredoymesha/devforge"><img src="card-devforge.svg" alt="DevForge – View Project" width="49%" /></a>
-  <a href="https://github.com/hredoymesha/personal-assistant"><img src="card-personal-assistant.svg" alt="Personal Assistant – View Project" width="49%" /></a>
+  <a href="https://github.com/hredoymesha/devforge"><img src="card-devforge-v4.svg" alt="DevForge – View Project" width="49%" /></a>
+  <a href="https://github.com/hredoymesha/personal-assistant"><img src="card-personal-assistant-v4.svg" alt="Personal Assistant – View Project" width="49%" /></a>
 </p>
 <p align="center">
   <a href="https://github.com/hredoymesha/fundraising-kpi-analysis"><img src="card-fundraising.svg" alt="Fundraising KPI Analysis – View Project" width="49%" /></a>
-  <a href="https://github.com/hredoymesha/excel-retail-operations-dashboard"><img src="card-excel-dashboard.svg" alt="Advanced Excel Retail Operations Dashboard – View Project" width="49%" /></a>
+  <a href="https://github.com/hredoymesha/excel-retail-operations-dashboard"><img src="card-excel-dashboard-v4.svg" alt="Excel Retail Operations Dashboard – View Project" width="49%" /></a>
 </p>
 <p align="center">
   <a href="https://github.com/hredoymesha/airbnb-market-insights-analysis"><img src="card-airbnb.svg" alt="Airbnb Market Insights Analysis – View Project" width="49%" /></a>
-  <a href="https://hredoymesha.github.io/vrgp-remote-guidance-case-study/"><img src="card-vrgp.svg" alt="VRGP Remote Guidance Case Study – View Project" width="49%" /></a>
+  <a href="https://hredoymesha.github.io/vrgp-remote-guidance-case-study/"><img src="card-vrgp-v4.svg" alt="VRGP Remote Guidance Case Study – View Project" width="49%" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/hredoymesha?tab=repositories"><img src="card-more.svg" alt="More on GitHub – View Repositories" width="100%" /></a>
+  <a href="https://github.com/hredoymesha?tab=repositories"><img src="card-more-v4.svg" alt="More on GitHub – View Repositories" width="100%" /></a>
 </p>
 
 <div align="center">
 
-## Let's Connect
+## Contact
 
 <table width="100%">
   <tr>
