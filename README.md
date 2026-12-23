@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://hredoymesha.com"><img src="header.svg" alt="Md Hredoy Mesha – Data & IT Analyst, Helsinki, Finland" width="100%" /></a>
+<a href="https://hredoymesha.com"><img src="header.svg" alt="MD Hredoy Mesha – Data & IT Analyst, Helsinki, Finland" width="100%" /></a>
 
 [![Website](https://img.shields.io/badge/Website-hredoymesha.com-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=13244A)](https://hredoymesha.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-meshahredoy-2563EB?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=13244A)](https://www.linkedin.com/in/meshahredoy)
@@ -44,10 +44,6 @@ I'm a Data & IT Analyst based in Helsinki, Finland, with an MSc in Governance of
 <p align="center">
   <a href="https://github.com/hredoymesha/fundraising-kpi-analysis"><img src="card-fundraising.svg" alt="Fundraising KPI Analysis – View Project" width="49%" /></a>
   <a href="https://github.com/hredoymesha/excel-retail-operations-dashboard"><img src="card-excel-dashboard-v4.svg" alt="Excel Retail Operations Dashboard – View Project" width="49%" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/hredoymesha/airbnb-market-insights-analysis"><img src="card-airbnb.svg" alt="Airbnb Market Insights Analysis – View Project" width="49%" /></a>
-  <a href="https://hredoymesha.github.io/vrgp-remote-guidance-case-study/"><img src="card-vrgp-v4.svg" alt="VRGP Remote Guidance Case Study – View Project" width="49%" /></a>
 </p>
 <p align="center">
   <a href="https://github.com/hredoymesha?tab=repositories"><img src="card-more-v4.svg" alt="More on GitHub – View Repositories" width="100%" /></a>
