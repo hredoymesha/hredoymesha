@@ -35,7 +35,7 @@ I'm a Data & IT Analyst based in Helsinki, Finland, with an MSc in Governance of
 
 ## Selected Projects
 
-<a href="https://github.com/hredoymesha?tab=repositories"><img src="ticker.svg" alt="Projects: DevForge, Personal Assistant, Fundraising KPI Analysis, Excel Retail Operations Dashboard, Airbnb Market Insights Analysis, VRGP Remote Guidance Case Study" width="100%" /></a>
+<a href="https://github.com/hredoymesha?tab=repositories"><img src="ticker.svg" alt="Projects: DevForge, Personal Assistant, Fundraising KPI Analysis, Excel Retail Operations Dashboard" width="100%" /></a>
 
 <p align="center">
   <a href="https://github.com/hredoymesha/devforge"><img src="card-devforge-v4.svg" alt="DevForge – View Project" width="49%" /></a>
